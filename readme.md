@@ -95,7 +95,7 @@ Don't forget to star the repo ⭐
 
 ## Authors
 
-[Eliaz Bobadilla](https://ultirequiem.com) - Creator and Maintainer 💪
+[Eliaz Bobadilla](https://ultirequiem.xyz) - Creator and Maintainer 💪
 
 See also the full list of
 [contributors](https://github.com/UltiRequiem/camelcase/contributors) who
